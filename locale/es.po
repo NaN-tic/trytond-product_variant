@@ -237,3 +237,27 @@ msgstr "Generar variantes"
 msgctxt "view:product.template:"
 msgid "Variants"
 msgstr "Variantes"
+
+msgctxt "model:product.attribute,string:"
+msgid "Product Attribute"
+msgstr "Atributos del producto"
+
+msgctxt "model:product.attribute.value,string:"
+msgid "Product Attribute Value"
+msgstr "Valores de los atributos"
+
+msgctxt "model:product.configuration,string:"
+msgid "Product Configuration"
+msgstr "Configuración de productos"
+
+msgctxt "model:product.configuration.code_separator,string:"
+msgid "Product Configuration Code Separator"
+msgstr "Separador del código de producto"
+
+msgctxt "model:product.product-attribute.value,string:"
+msgid "Product - Attribute Value"
+msgstr "Producto - Valor del atributo"
+
+msgctxt "model:product.template-product.attribute,string:"
+msgid "Product Template - Product Attribute"
+msgstr "Plantilla de producto - Atributo de producto"
